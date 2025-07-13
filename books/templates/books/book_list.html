@@ -1,0 +1,13 @@
+{% block content %}
+<h1>All Books</h1>
+
+{% for book in books %}
+<!--  "for book in book_list" the name of the object is <model>_list, given by our model is named book-->
+<ul>
+    <li>Title: {{ book.title }}</li>
+    <li>Subtitle: {{ book.subtitle }}</li>
+    <li>Author: {{ book.author }}</li>
+    <li>ISBN: {{ book.isbn }}</li>
+</ul>
+{% endfor %}
+{% endblock content %}
